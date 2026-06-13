@@ -1,4 +1,4 @@
-package com.deepak.task_manager.model;
+package com.sanvi.task_manager.model;
 
 import jakarta.persistence.*;
 import lombok.*;

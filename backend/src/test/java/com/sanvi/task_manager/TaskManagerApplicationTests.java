@@ -1,4 +1,4 @@
-package com.deepak.task_manager;
+package com.sanvi.task_manager;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

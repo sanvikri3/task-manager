@@ -1,7 +1,7 @@
-package com.deepak.task_manager.Controller;
+package com.sanvi.task_manager.Controller;
 
-import com.deepak.task_manager.model.Task;
-import com.deepak.task_manager.Repository.TaskRepository;
+import com.sanvi.task_manager.model.Task;
+import com.sanvi.task_manager.Repository.TaskRepository;
 import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDate;
